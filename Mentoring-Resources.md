@@ -18,7 +18,7 @@
 ## Course Dependencies
 [AY19-20](https://github.com/rjlutz/itec-plans/tree/master/AY19-20/outputs)
 
-##initiating a text/audio/video appointment via MS Teams
+## Initiating a text/audio/video appointment via MS Teams
 [Instructions](https://github.com/rjlutz/itec-plans/blob/master/docs/TextAudioVideoChatWithTeams.pdf)
 
 ## Scheduling a Mentoring Appointment
