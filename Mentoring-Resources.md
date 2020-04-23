@@ -7,9 +7,9 @@
 * [Change of Major On-Line eForm](https://registrar.ggc.edu/)
 
 ## On my.ggc.edu (you will need to login there first)
-* [2 Year Projected Schedule for ITEC](https://my.ggc.edu/documents/10180/548486/Copy+of+ITEC+Two+Year+Schedule-Fall+2020+thru+Summer+20221.xlsx/3d6a764e-ed63-4f56-8fa8-a5f64eb1c061) 
-* [3 Year Projected Schedule for ITEC](https://my.ggc.edu/documents/10180/548486/Copy+of+SST-GGC+Complete-IT-20-23+%283+year+plan%29.xlsx/fd939fbc-9ad3-4775-a532-e431f47d790b)
-* [ITEC Mentoring Milestones](https://my.ggc.edu/documents/10180/2083978/MentoringMilestones+-+ITEC.pdf/dbb95270-991e-40d9-934b-b624af3f5539) 
+* [2 Year Projected Schedule for ITEC](https://ggc.view.usg.edu/shared/myGGC/ITEC_Two-Year_Schedule_Fall2020-Summer2022.xlsx) 
+* [3 Year Projected Schedule for ITEC](https://ggc.view.usg.edu/shared/myGGC/SST-GGC_Complete-IT-2020-2023_3-year-plan.xlsx)
+* [ITEC Mentoring Milestones](https://ggc.view.usg.edu/shared/myGGC/MentoringMilestones_-_ITEC.pdf?_&d2lSessionVal=cieBSrUrLkOEdKh9d5QY7tsdl) 
 
 ## Graduation Planning
 * Login to Banner, click on _Student and Financial Aid_ -> _View Student Record_ -> _Apply for Graduation_
