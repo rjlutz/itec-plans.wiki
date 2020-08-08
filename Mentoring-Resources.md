@@ -8,11 +8,11 @@
 
 ## On D2L Brightspace (you do not need to login there first)
 * Index of Docs: Open the More tab at the top of the page, nav to Links from MyGGC
-![image of navigation to Links from MyGGC page](https://boblutz.info/itec4550-spring-2020/)
+ ![image of navigation to Links from MyGGC page](https://github.com/rjlutz/itec-plans/blob/master/docs/LinksFromMyGGC.png)
 * Direct Links
-** [2 Year Projected Schedule for ITEC](https://ggc.view.usg.edu/shared/myGGC/ITEC_Two-Year_Schedule_Fall2020-Summer2022.xlsx) 
-** [3 Year Projected Schedule for ITEC](https://ggc.view.usg.edu/shared/myGGC/SST-GGC_Complete-IT-2020-2023_3-year-plan.xlsx)
-** [ITEC Mentoring Milestones](https://ggc.view.usg.edu/shared/myGGC/MentoringMilestones_-_ITEC.pdf?_&d2lSessionVal=cieBSrUrLkOEdKh9d5QY7tsdl) 
+ * [2 Year Projected Schedule for ITEC](https://ggc.view.usg.edu/shared/myGGC/ITEC_Two-Year_Schedule_Fall2020-Summer2022.xlsx) 
+ * [3 Year Projected Schedule for ITEC](https://ggc.view.usg.edu/shared/myGGC/SST-GGC_Complete-IT-2020-2023_3-year-plan.xlsx)
+ * [ITEC Mentoring Milestones](https://ggc.view.usg.edu/shared/myGGC/MentoringMilestones_-_ITEC.pdf?_&d2lSessionVal=cieBSrUrLkOEdKh9d5QY7tsdl) 
 
 ## Graduation Planning
 * Login to Banner, click on _Student and Financial Aid_ -> _View Student Record_ -> _Apply for Graduation_
