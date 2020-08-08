@@ -20,6 +20,7 @@
 
 ## Course Dependencies
 [AY19-20](https://github.com/rjlutz/itec-plans/tree/master/AY19-20/outputs)
+[AY20-21](https://github.com/rjlutz/itec-plans/tree/master/AY20-21/outputs)
 
 ## Initiating a text/audio/video appointment via MS Teams
 [Instructions](https://github.com/rjlutz/itec-plans/blob/master/docs/TextAudioVideoChatWithTeams.pdf)
