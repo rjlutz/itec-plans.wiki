@@ -9,10 +9,12 @@
 ## On D2L Brightspace (you do not need to login there first)
 * Index: Open the More tab at the top of the page, nav to Links from MyGGC
  ![image of navigation to Links from MyGGC page](https://github.com/rjlutz/itec-plans/blob/master/docs/LinksFromMyGGC.png)
-* Direct Links
+## Direct Links
   * [2 Year Projected Schedule for ITEC](https://ggc.view.usg.edu/shared/myGGC/ITEC_Two-Year_Schedule_Fall2020-Summer2022.xlsx) 
   * [3 Year Projected Schedule for ITEC](https://ggc.view.usg.edu/shared/myGGC/SST-GGC_Complete-IT-2020-2023_3-year-plan.xlsx)
-  * [ITEC Mentoring Milestones](https://ggc.view.usg.edu/shared/myGGC/MentoringMilestones_-_ITEC.pdf?_&d2lSessionVal=cieBSrUrLkOEdKh9d5QY7tsdl) 
+  * [ITEC Mentoring Milestones](https://www.ggc.edu/academics/_docs/mentoring-milestones/MentoringMilestones_InformationTechnology.pdf) 
+  * Fall 2020 [Registration Tips](https://github.com/rjlutz/itec-plans/blob/master/docs/Registration%20Tips%20-%20Online%20and%20Hybrid%20classes.pdf)
+  * [List of Registered Student Organizations](https://ggc.presence.io/organizations)
 
 ## Graduation Planning
 * Login to Banner, click on _Student and Financial Aid_ -> _View Student Record_ -> _Apply for Graduation_
